@@ -1,1 +1,1 @@
-Humans should never do a human's task.
+Humans should never do a computer's task.
