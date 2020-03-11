@@ -1,5 +1,3 @@
-Humans should never do a computer's task.
-
 Forms2PKG script was created to convert Oracle Forms files and recycle their contents into Oracle database packages whose contents can be called from any other interface. This script can be installed under any Oracle database version starting from 11g XE which is free. For this purpose, any Oracle Forms version which generates a file named Object List Report is suitable for this automated conversion.
 
 Current scenario:
