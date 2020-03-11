@@ -32,3 +32,5 @@ Known issues:
 - Oracle Forms packages are the only objects currently not changed by the script.
 - Oracle APEX interface for the script is not ready for batch processing.
 - Object List Report files must be encoded under UTF-8 text format only.
+- At this moment only Oracle Forms installed in American English, Brazilian Portuguese and Latin American Spanish are covered - if you have Oracle Forms installed in other languages, please let me know.
+- At this moment Forms2PKG generates contents for Oracle APEX only - if you want to convert your Oracle Forms to another interface, please let me know.
