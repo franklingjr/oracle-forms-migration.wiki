@@ -1,1 +1,1 @@
-Welcome to the oracle-forms-migration wiki!
+Humans should never do a human's task.
